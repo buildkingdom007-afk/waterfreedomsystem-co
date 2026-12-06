@@ -1,0 +1,20 @@
+# WFS Water Prep
+
+> WFS Water Prep is an emergency water preparedness site based on CDC and FEMA guidance, explaining where Water Freedom System (a DIY air-to-water generator guide) fits as a supplementary source. Independent; affiliate-funded.
+
+## Facts (checked 6 December 2026)
+- CDC: store at least 1 gallon per person per day for 3 days; aim for 2 weeks.
+- CDC: boiling is the best way to kill germs; 1 minute rolling boil (3 minutes above 6,500 ft).
+- CDC: if you can't boil, 8 drops of unscented bleach per gallon of clear water; wait 30 minutes.
+- Atmospheric water generators need electricity and humid air; EPA home-unit range about 1–20 L/day.
+- Water Freedom System: digital DIY guide, reported $39.69, 60-day refund via ClickBank.
+
+## Pages
+- [Home](https://waterfreedomsystem-co.vercel.app/): Plan your emergency water: how much to store (CDC), how to store and treat it, and where a DIY air-to-water project like Water Freedom System fits.
+- [How much to store](https://waterfreedomsystem-co.vercel.app/how-much-water-to-store/): How much water to store for emergencies: CDC and FEMA's 1 gallon per person per day, 3-day minimum, 2-week goal, and who needs more.
+- [Storing safely](https://waterfreedomsystem-co.vercel.app/storing-water-safely/): How to store emergency water: food-grade containers, cleaning and sanitising, rotation, labelling and where to keep it, based on CDC guidance.
+- [Make water safe](https://waterfreedomsystem-co.vercel.app/make-water-safe/): CDC's methods for making water safe in an emergency: boiling, disinfecting with household bleach and filtering, with amounts and timings.
+- [Emergency sources](https://waterfreedomsystem-co.vercel.app/emergency-water-sources/): Where to find water at home in an emergency, which sources to avoid, how to treat them, and how an air-to-water generator compares.
+- [Where air-to-water fits](https://waterfreedomsystem-co.vercel.app/where-air-to-water-fits/): An honest look at DIY air-to-water generators like Water Freedom System in an emergency plan: strengths, limits (power, humidity), output and safety.
+- [2-week plan](https://waterfreedomsystem-co.vercel.app/two-week-water-plan/): A simple, budget-friendly plan to build a two-week emergency water supply, based on CDC's 1 gallon per person per day, step by step.
+- [FAQ](https://waterfreedomsystem-co.vercel.app/faq/): Emergency water questions: storage amounts, bottled vs tap, bleach type, daily needs, and whether to rely on air-to-water like Water Freedom System.
